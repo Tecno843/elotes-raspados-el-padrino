@@ -1,5 +1,7 @@
 # Elotes y Raspados El Padrino
 
-Página web con menú completo y pedidos por WhatsApp al 453-136-7396. Sitio estático en un solo `index.html` (imágenes incrustadas).
+Código exacto del proyecto de Lovable (rutas, componentes, menú, carrito y estilos),
+con el andamiaje mínimo TanStack Start + Vite para compilar fuera de Lovable.
+Los assets exactos van en `assets-base64/` y se decodifican a `public/` en el build.
 
-En vivo: https://elotes-raspados-el-padrino.vercel.app
+Publicado en https://elotes-raspados-el-padrino.vercel.app
